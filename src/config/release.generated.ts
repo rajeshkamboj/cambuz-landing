@@ -10,49 +10,49 @@
  *                  from this list when it is deleted upstream.
  */
 export const release = {
-  "tag": "v1.1.0-build.95",
+  "tag": "v1.1.0-build.108",
   "version": "1.1.0",
   "prerelease": true,
   "automaticBuild": true,
-  "publishedAt": "2026-10-29T07:53:32Z",
-  "sourceCommit": "ecfe36e5cb910f91a0b2ab92e5807188200fed86",
-  "releasePageUrl": "https://github.com/rajeshkamboj/cambuz-pdf/releases/tag/v1.1.0-build.95",
+  "publishedAt": "2026-11-25T08:17:14Z",
+  "sourceCommit": "f6d0c00e39852de5966eaad48d34eded7c427fd5",
+  "releasePageUrl": "https://github.com/rajeshkamboj/cambuz-pdf/releases/tag/v1.1.0-build.108",
   "artifacts": {
     "winX64Setup": {
       "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
-      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
-      "bytes": 102040891,
-      "sha256": "48b62d28521d7f9ebd1ed3e4caa6fd555fb1296a6e64cccb90b9a4845220a6ee"
+      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.108/Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+      "bytes": 104629159,
+      "sha256": "dad2694e3ac231f8cf8d77c70e99372efa3080e96aaa59f4002070924a83233c"
     },
     "winX64Portable": {
       "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
-      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
-      "bytes": 101623107,
-      "sha256": "41cac076983fa76a594a9c758153e428608c141095189e9f3a413d807e560b9f"
+      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.108/Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+      "bytes": 104211397,
+      "sha256": "74b041b6209cf5ccc8c5cff4a64ef515f5fb1a0c9640b971d69a9dc8b37a885c"
     },
     "linuxX8664AppImage": {
       "fileName": "Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
-      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
-      "bytes": 97505744,
-      "sha256": "c98214c8d4ddc641885b9810b4bbf5c62a4a918efa7ee3e592c025eb413cc295"
+      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.108/Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+      "bytes": 97509843,
+      "sha256": "073db1aa5fd1194bf58c11b276d58544db1a8420839b64452a8db7ec2ac60674"
     },
     "macArm64Dmg": {
       "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
-      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
-      "bytes": 111898724,
-      "sha256": "551497d628200c42ab46d036882dce8e881dea8e929ef4fbe049c3ff21b77d4f"
+      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.108/Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+      "bytes": 111892463,
+      "sha256": "12c134a1429258980d2d6e6b799ef761fbba6d5575f4597221c9d31905b323a7"
     },
     "macArm64Zip": {
       "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
-      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
-      "bytes": 116822604,
-      "sha256": "198b357eeb7b5aebdec772025dd22a46721501fa525f954d784fcc54a2417249"
+      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.108/Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+      "bytes": 116824879,
+      "sha256": "172158541b0ee4f443dc94785294db04dc36c772dd1b963c7bb0b0d662507f0f"
     },
     "checksums": {
       "fileName": "SHA256SUMS.txt",
-      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/SHA256SUMS.txt",
+      "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.108/SHA256SUMS.txt",
       "bytes": 539,
-      "sha256": "83a372b33527db29492d216bc6e2809510e972b804cd121f1798c46ed9836569"
+      "sha256": "a1b9ea5535257d25c23a8af3e52b113a76700ecddfe200eb5b3014dbfc5e1a82"
     }
   },
   "releaseNotesUrl": "https://github.com/rajeshkamboj/cambuz-pdf/blob/main/docs/RELEASE-NOTES-1.1.0.md"
@@ -64,6 +64,147 @@ export const release = {
  * checksum GitHub reported for it. They are not maintained or patched.
  */
 export const releaseHistory = [
+  {
+    "tag": "v1.1.0-build.105",
+    "version": "1.1.0",
+    "prerelease": true,
+    "automaticBuild": true,
+    "publishedAt": "2026-11-25T07:24:44Z",
+    "sourceCommit": "33339fb9a2da2320dd8c892829d79530ce42c437",
+    "releasePageUrl": "https://github.com/rajeshkamboj/cambuz-pdf/releases/tag/v1.1.0-build.105",
+    "artifacts": {
+      "winX64Setup": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.105/Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+        "bytes": 104624376,
+        "sha256": "36ed2e5f0e2160089f663fe232d620ec7b776ca83a03dccc94fa920d91def013"
+      },
+      "winX64Portable": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.105/Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+        "bytes": 104206595,
+        "sha256": "6258ed33940c393f4a7ef28a6006ff73f7dc36780086ffdf351b1ffc7ec22339"
+      },
+      "linuxX8664AppImage": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.105/Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+        "bytes": 97509801,
+        "sha256": "e10c7afbba4aa4c6ad73e5e93d770854dcd8988481c9f16d4e4e94cd635dc3c5"
+      },
+      "macArm64Dmg": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.105/Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+        "bytes": 111894010,
+        "sha256": "31274f88733a4181721aa9fbe3d1b1c4e6d43a6904a259ee47008bb98deab0d5"
+      },
+      "macArm64Zip": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.105/Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+        "bytes": 116823852,
+        "sha256": "d5738a61b8c79cf21c3703ae72c37b910db35f19745941b7de81f50e3d62cb8f"
+      },
+      "checksums": {
+        "fileName": "SHA256SUMS.txt",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.105/SHA256SUMS.txt",
+        "bytes": 539,
+        "sha256": "ea581ae140202d3c1e4fe927dd5d8532fc52c60c85a220d5511735739256a210"
+      }
+    }
+  },
+  {
+    "tag": "v1.1.0-build.102",
+    "version": "1.1.0",
+    "prerelease": true,
+    "automaticBuild": true,
+    "publishedAt": "2026-11-25T06:41:34Z",
+    "sourceCommit": "175434f6f029323d26d745ea24111137fb4f7272",
+    "releasePageUrl": "https://github.com/rajeshkamboj/cambuz-pdf/releases/tag/v1.1.0-build.102",
+    "artifacts": {
+      "winX64Setup": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.102/Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+        "bytes": 104622218,
+        "sha256": "a7f557dc09e826812884965a3f35c65339deeb74a18cceca714140719c9053fc"
+      },
+      "winX64Portable": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.102/Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+        "bytes": 104204449,
+        "sha256": "3d2ae1e36faddd0d369226217dd34cf1b70c6579640fed6987848c6944d977d1"
+      },
+      "linuxX8664AppImage": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.102/Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+        "bytes": 97505668,
+        "sha256": "2fd511a1f265168983cb9528a1dd5ef43b0e30c0708054726bf9ee51a797ada6"
+      },
+      "macArm64Dmg": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.102/Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+        "bytes": 111893176,
+        "sha256": "06493fc98edcaa915160a531fb976e30d1c7b0490533b90891f18e2fefd92081"
+      },
+      "macArm64Zip": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.102/Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+        "bytes": 116823399,
+        "sha256": "8f5a5451517b9025387f94c48d53c8c81948b9fd253b15fc3b5c73b4d22cdbaa"
+      },
+      "checksums": {
+        "fileName": "SHA256SUMS.txt",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.102/SHA256SUMS.txt",
+        "bytes": 539,
+        "sha256": "1a7046b54638a12d3c5a204c0259769bd8cecd3394b47bd0fae2a14ccb2730a7"
+      }
+    }
+  },
+  {
+    "tag": "v1.1.0-build.95",
+    "version": "1.1.0",
+    "prerelease": true,
+    "automaticBuild": true,
+    "publishedAt": "2026-10-29T07:53:32Z",
+    "sourceCommit": "ecfe36e5cb910f91a0b2ab92e5807188200fed86",
+    "releasePageUrl": "https://github.com/rajeshkamboj/cambuz-pdf/releases/tag/v1.1.0-build.95",
+    "artifacts": {
+      "winX64Setup": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-win-x64-setup.exe",
+        "bytes": 102040891,
+        "sha256": "48b62d28521d7f9ebd1ed3e4caa6fd555fb1296a6e64cccb90b9a4845220a6ee"
+      },
+      "winX64Portable": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-win-x64-portable.exe",
+        "bytes": 101623107,
+        "sha256": "41cac076983fa76a594a9c758153e428608c141095189e9f3a413d807e560b9f"
+      },
+      "linuxX8664AppImage": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-linux-x86_64.AppImage",
+        "bytes": 97505744,
+        "sha256": "c98214c8d4ddc641885b9810b4bbf5c62a4a918efa7ee3e592c025eb413cc295"
+      },
+      "macArm64Dmg": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-mac-arm64.dmg",
+        "bytes": 111898724,
+        "sha256": "551497d628200c42ab46d036882dce8e881dea8e929ef4fbe049c3ff21b77d4f"
+      },
+      "macArm64Zip": {
+        "fileName": "Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/Cambuz-PDF-Reader-1.1.0-mac-arm64.zip",
+        "bytes": 116822604,
+        "sha256": "198b357eeb7b5aebdec772025dd22a46721501fa525f954d784fcc54a2417249"
+      },
+      "checksums": {
+        "fileName": "SHA256SUMS.txt",
+        "url": "https://github.com/rajeshkamboj/cambuz-pdf/releases/download/v1.1.0-build.95/SHA256SUMS.txt",
+        "bytes": 539,
+        "sha256": "83a372b33527db29492d216bc6e2809510e972b804cd121f1798c46ed9836569"
+      }
+    }
+  },
   {
     "tag": "v1.1.0-build.89",
     "version": "1.1.0",
